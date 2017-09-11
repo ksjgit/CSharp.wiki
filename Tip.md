@@ -21,3 +21,8 @@ WPF --> XAML
 ====================================================
 
 try catch 예외처리는 매우 무거운 처리임.. for문에 try catch 사용하면 엄청 느림..
+
+====================================================
+
+int?, double? --> null 을 가질수 있음
+https://docs.microsoft.com/ko-kr/dotnet/csharp/programming-guide/nullable-types/using-nullable-types  참조
